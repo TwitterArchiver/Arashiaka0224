@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2105459611126181888"
+      ]
+    },
+    "author_id": "2061085349976432640",
+    "conversation_id": "2105459618491326665",
+    "created_at": "2026-10-01T00:47:45.000Z",
+    "display_text_range": [
+      0,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-01T01:47:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2105459618491326665"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 6,
+          "start": 2,
+          "tag": "パパ活"
+        },
+        {
+          "end": 11,
+          "start": 7,
+          "tag": "地雷系"
+        },
+        {
+          "end": 21,
+          "start": 12,
+          "tag": "jiraikei"
+        },
+        {
+          "end": 27,
+          "start": 22,
+          "tag": "メンヘラ"
+        },
+        {
+          "end": 47,
+          "start": 28,
+          "tag": "雰囲気１ｍｍでもいいと思ったらいいね"
+        },
+        {
+          "end": 54,
+          "start": 48,
+          "tag": "fypシ゚"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/TbqpKYWX7f",
+          "end": 78,
+          "expanded_url": "https://x.com/Arashiaka0224/status/2105459618491326665/photo/1",
+          "media_key": "3_2105459611126181888",
+          "start": 55,
+          "url": "https://t.co/TbqpKYWX7f"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105459618491326665",
+    "lang": "und",
+    "media_metadata": [
+      {
+        "media_key": "3_2105459611126181888"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "ω #パパ活 #地雷系 #jiraikei #メンヘラ #雰囲気１ｍｍでもいいと思ったらいいね #fypシ゚ https://t.co/TbqpKYWX7f"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2105459611126181888",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTgYXHIbsAANxLw.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105459611126181888"
+          ]
+        },
+        "author_id": "2061085349976432640",
+        "conversation_id": "2105459618491326665",
+        "created_at": "2026-10-01T00:47:45.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T01:47:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105459618491326665"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 6,
+              "start": 2,
+              "tag": "パパ活"
+            },
+            {
+              "end": 11,
+              "start": 7,
+              "tag": "地雷系"
+            },
+            {
+              "end": 21,
+              "start": 12,
+              "tag": "jiraikei"
+            },
+            {
+              "end": 27,
+              "start": 22,
+              "tag": "メンヘラ"
+            },
+            {
+              "end": 47,
+              "start": 28,
+              "tag": "雰囲気１ｍｍでもいいと思ったらいいね"
+            },
+            {
+              "end": 54,
+              "start": 48,
+              "tag": "fypシ゚"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/TbqpKYWX7f",
+              "end": 78,
+              "expanded_url": "https://x.com/Arashiaka0224/status/2105459618491326665/photo/1",
+              "media_key": "3_2105459611126181888",
+              "start": 55,
+              "url": "https://t.co/TbqpKYWX7f"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105459618491326665",
+        "lang": "und",
+        "media_metadata": [
+          {
+            "media_key": "3_2105459611126181888"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "ω #パパ活 #地雷系 #jiraikei #メンヘラ #雰囲気１ｍｍでもいいと思ったらいいね #fypシ゚ https://t.co/TbqpKYWX7f"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-31T14:01:42.000Z",
+        "description": "最低🚪88 私信只回zfb口令\n双相1型 asd 焦虑障碍 cptsd/intj💜/血腥黄色猎奇键政避雷/#drugtwt/互fo互转欢迎/LGBTQ友好🏳️‍⚧️友好/真心话碎碎念/电波系女子/讨厌我或者喜欢我就给我打钱吧",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 61,
+                "start": 53,
+                "tag": "drugtwt"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Arashi0224",
+                "end": 23,
+                "expanded_url": "http://t.me/Arashi0224",
+                "start": 0,
+                "url": "https://t.co/dxbSmc3fRg"
+              }
+            ]
+          }
+        },
+        "id": "2061085349976432640",
+        "is_identity_verified": false,
+        "location": "未來電波基地",
+        "most_recent_tweet_id": "2105459618491326665",
+        "name": "Arashi",
+        "pinned_tweet_id": "2062420765241471117",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2061085349976432640/1788821807",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061085919617363968/PrIUHU4t_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 415,
+          "following_count": 216,
+          "like_count": 484,
+          "listed_count": 2,
+          "media_count": 36,
+          "tweet_count": 222
+        },
+        "url": "https://t.co/dxbSmc3fRg",
+        "username": "Arashiaka0224",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

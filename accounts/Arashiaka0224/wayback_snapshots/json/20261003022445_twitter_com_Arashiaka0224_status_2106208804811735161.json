@@ -1,0 +1,296 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2061085349976432640",
+    "conversation_id": "2105924095401758911",
+    "created_at": "2026-10-03T02:24:45.000Z",
+    "display_text_range": [
+      30,
+      106
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-03T03:24:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106208804811735161"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2009932239149342720",
+          "start": 0,
+          "username": "autisticDXM"
+        },
+        {
+          "end": 29,
+          "id": "2037210164131225604",
+          "start": 13,
+          "username": "Zoink3118675425"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106208804811735161",
+    "in_reply_to_user_id": "2009932239149342720",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106031362423812591",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@autisticDXM @Zoink3118675425 大剂量缓释用来压制重躁狂的效果还可以 但是扰乱代谢是真的就算原研药吃了不胖也有影响 抵制滥用 除非没有别的选择且医生专业的情况下遵医嘱吃我觉得还是没问题"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2061085349976432640",
+        "conversation_id": "2105924095401758911",
+        "created_at": "2026-10-03T02:24:45.000Z",
+        "display_text_range": [
+          30,
+          106
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T03:24:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106208804811735161"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2009932239149342720",
+              "start": 0,
+              "username": "autisticDXM"
+            },
+            {
+              "end": 29,
+              "id": "2037210164131225604",
+              "start": 13,
+              "username": "Zoink3118675425"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106208804811735161",
+        "in_reply_to_user_id": "2009932239149342720",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106031362423812591",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@autisticDXM @Zoink3118675425 大剂量缓释用来压制重躁狂的效果还可以 但是扰乱代谢是真的就算原研药吃了不胖也有影响 抵制滥用 除非没有别的选择且医生专业的情况下遵医嘱吃我觉得还是没问题"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2009932239149342720",
+        "conversation_id": "2105924095401758911",
+        "created_at": "2026-10-02T14:39:39.000Z",
+        "display_text_range": [
+          17,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T15:39:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106031362423812591"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2037210164131225604",
+              "start": 0,
+              "username": "Zoink3118675425"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106031362423812591",
+        "in_reply_to_user_id": "2037210164131225604",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 508,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105924095401758911",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Zoink3118675425 我都吃了八年了草 不过我个人体质吧没有观察到啥不好的作用"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-31T14:01:42.000Z",
+        "description": "最低🚪88 私信只回zfb口令\n双相1型 asd 焦虑障碍 cptsd/intj💜/血腥黄色猎奇键政避雷/#drugtwt/互fo互转欢迎/LGBTQ友好🏳️‍⚧️友好/真心话碎碎念/电波系女子/讨厌我或者喜欢我就给我打钱吧",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 61,
+                "start": 53,
+                "tag": "drugtwt"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Arashi0224",
+                "end": 23,
+                "expanded_url": "http://t.me/Arashi0224",
+                "start": 0,
+                "url": "https://t.co/dxbSmc3fRg"
+              }
+            ]
+          }
+        },
+        "id": "2061085349976432640",
+        "is_identity_verified": false,
+        "location": "未來電波基地",
+        "most_recent_tweet_id": "2106208804811735161",
+        "name": "Arashi",
+        "pinned_tweet_id": "2062420765241471117",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2061085349976432640/1788821807",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061085919617363968/PrIUHU4t_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 417,
+          "following_count": 219,
+          "like_count": 500,
+          "listed_count": 2,
+          "media_count": 37,
+          "tweet_count": 233
+        },
+        "url": "https://t.co/dxbSmc3fRg",
+        "username": "Arashiaka0224",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-10T10:16:12.000Z",
+        "description": "she/they丨pansexual丨 #drugtwt #venttwt 丨AuDHD cptsd depression ദ്ദി˶ᗜ𖥦ᗜ)✧丨Eng/日本語/中文/svenska丨moot plzzzz",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 28,
+                "start": 20,
+                "tag": "drugtwt"
+              },
+              {
+                "end": 37,
+                "start": 29,
+                "tag": "venttwt"
+              }
+            ]
+          }
+        },
+        "id": "2009932239149342720",
+        "is_identity_verified": false,
+        "location": "lw: 44kg  hw: 51kg  ugw: 40kg",
+        "most_recent_tweet_id": "2106031362423812591",
+        "name": "chocobar",
+        "pinned_tweet_id": "2010255383986876479",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2009932239149342720/1768391932",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011401392490237952/ZMO4U0oR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 35,
+          "following_count": 38,
+          "like_count": 374,
+          "listed_count": 0,
+          "media_count": 31,
+          "tweet_count": 205
+        },
+        "url": "",
+        "username": "autisticDXM",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-26T16:49:53.000Z",
+        "description": "intp/互fo/audhd\n热爱药理学",
+        "id": "2037210164131225604",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2106068774193660236",
+        "name": "链光",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081896585886314496/XZ8_hwgz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 197,
+          "following_count": 447,
+          "like_count": 410,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 282
+        },
+        "url": "",
+        "username": "Zoink3118675425",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

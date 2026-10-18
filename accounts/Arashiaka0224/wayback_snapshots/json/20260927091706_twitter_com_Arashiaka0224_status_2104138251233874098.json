@@ -1,0 +1,334 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2061085349976432640",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Steak",
+          "id": "825065204106948608",
+          "name": "Steak"
+        }
+      },
+      {
+        "domain": {
+          "description": "Topics about food, like Donuts or Brunch",
+          "id": "152",
+          "name": "Food"
+        },
+        "entity": {
+          "description": "Steak",
+          "id": "825065204106948608",
+          "name": "Steak"
+        }
+      }
+    ],
+    "conversation_id": "2104138251233874098",
+    "created_at": "2026-09-27T09:17:06.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-27T10:17:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2104138251233874098"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/rusu1034294/st…",
+          "end": 33,
+          "expanded_url": "https://twitter.com/rusu1034294/status/2103857019665121471",
+          "start": 10,
+          "url": "https://t.co/MawYQeG4m0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2104138251233874098",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2103857019665121471",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这个我是真想吃了啊 https://t.co/MawYQeG4m0"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1473,
+        "media_key": "3_2103857013692489728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTJmzqda4AAixI3.jpg",
+        "width": 1179
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2061085349976432640",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Steak",
+              "id": "825065204106948608",
+              "name": "Steak"
+            }
+          },
+          {
+            "domain": {
+              "description": "Topics about food, like Donuts or Brunch",
+              "id": "152",
+              "name": "Food"
+            },
+            "entity": {
+              "description": "Steak",
+              "id": "825065204106948608",
+              "name": "Steak"
+            }
+          }
+        ],
+        "conversation_id": "2104138251233874098",
+        "created_at": "2026-09-27T09:17:06.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-27T10:17:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2104138251233874098"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/rusu1034294/st…",
+              "end": 33,
+              "expanded_url": "https://twitter.com/rusu1034294/status/2103857019665121471",
+              "start": 10,
+              "url": "https://t.co/MawYQeG4m0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104138251233874098",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103857019665121471",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这个我是真想吃了啊 https://t.co/MawYQeG4m0"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2103857013692489728"
+          ]
+        },
+        "author_id": "1957851442141884418",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Steak",
+              "id": "825065204106948608",
+              "name": "Steak"
+            }
+          },
+          {
+            "domain": {
+              "description": "Topics about food, like Donuts or Brunch",
+              "id": "152",
+              "name": "Food"
+            },
+            "entity": {
+              "description": "Steak",
+              "id": "825065204106948608",
+              "name": "Steak"
+            }
+          }
+        ],
+        "conversation_id": "2103857019665121471",
+        "created_at": "2026-09-26T14:39:35.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-26T15:39:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103857019665121471"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/uczxLLExPE",
+              "end": 52,
+              "expanded_url": "https://x.com/rusu1034294/status/2103857019665121471/photo/1",
+              "media_key": "3_2103857013692489728",
+              "start": 29,
+              "url": "https://t.co/uczxLLExPE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103857019665121471",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2103857013692489728"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3600,
+          "impression_count": 4982191,
+          "like_count": 51372,
+          "quote_count": 1391,
+          "reply_count": 718,
+          "retweet_count": 4248
+        },
+        "reply_settings": "everyone",
+        "text": "レアステーキ食べました！！！脂が乗ってて美味しかったです https://t.co/uczxLLExPE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-31T14:01:42.000Z",
+        "description": "最低🚪88 私信只回zfb口令\n双相1型 asd 焦虑障碍 cptsd/intj💜/血腥黄色猎奇键政避雷/#drugtwt/互fo互转欢迎/LGBTQ友好🏳️‍⚧️友好/真心话碎碎念/电波系女子/讨厌我或者喜欢我就给我打钱吧",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 61,
+                "start": 53,
+                "tag": "drugtwt"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Arashi0224",
+                "end": 23,
+                "expanded_url": "http://t.me/Arashi0224",
+                "start": 0,
+                "url": "https://t.co/dxbSmc3fRg"
+              }
+            ]
+          }
+        },
+        "id": "2061085349976432640",
+        "is_identity_verified": false,
+        "location": "未來電波基地",
+        "most_recent_tweet_id": "2104138251233874098",
+        "name": "Arashi",
+        "pinned_tweet_id": "2062420765241471117",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2061085349976432640/1788821807",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061085919617363968/PrIUHU4t_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 401,
+          "following_count": 215,
+          "like_count": 473,
+          "listed_count": 2,
+          "media_count": 35,
+          "tweet_count": 219
+        },
+        "url": "https://t.co/dxbSmc3fRg",
+        "username": "Arashiaka0224",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-19T17:05:48.000Z",
+        "description": "高校中退\n好きなツイートをリツイートすることで生計を立てています",
+        "id": "1957851442141884418",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2104097353670291672",
+        "name": "留守番電話",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1958118376238419968/K2i07v2x_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 332,
+          "following_count": 210,
+          "like_count": 7971,
+          "listed_count": 1,
+          "media_count": 60,
+          "tweet_count": 993
+        },
+        "url": "",
+        "username": "rusu1034294",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

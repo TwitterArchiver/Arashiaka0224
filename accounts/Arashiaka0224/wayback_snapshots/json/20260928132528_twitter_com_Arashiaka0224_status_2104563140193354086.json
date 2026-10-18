@@ -1,0 +1,340 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2104562226392911872"
+      ],
+      "media_source_tweet_id": [
+        "2104562235968565630"
+      ]
+    },
+    "author_id": "2061085349976432640",
+    "conversation_id": "2104563140193354086",
+    "created_at": "2026-09-28T13:25:28.000Z",
+    "display_text_range": [
+      0,
+      96
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-28T14:25:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2104563140193354086"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2097678869654548481",
+          "start": 3,
+          "username": "huangjiefurhm7"
+        },
+        {
+          "end": 41,
+          "id": "2009620713460887553",
+          "start": 27,
+          "username": "HujiaoFen_sad"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/g2WJoJ2mBG",
+          "end": 96,
+          "expanded_url": "https://x.com/huangjiefurhm7/status/2104562235968565630/photo/1",
+          "media_key": "3_2104562226392911872",
+          "start": 73,
+          "url": "https://t.co/g2WJoJ2mBG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2104563140193354086",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2104562226392911872"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2104562235968565630",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @huangjiefurhm7: 2.0了，前世@HujiaoFen_sad，求求泥们再fo回我吧喵૮ o̴̶̷᷄ ·̫ o̴̶̷̥᷅ ა https://t.co/g2WJoJ2mBG"
+  },
+  "errors": [
+    {
+      "detail": "User has been suspended: [HujiaoFen_sad].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "HujiaoFen_sad",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "HujiaoFen_sad"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "height": 3413,
+        "media_key": "3_2104562226392911872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTToMcfa0AAvy2V.jpg",
+        "width": 2560
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2104562226392911872"
+          ],
+          "media_source_tweet_id": [
+            "2104562235968565630"
+          ]
+        },
+        "author_id": "2061085349976432640",
+        "conversation_id": "2104563140193354086",
+        "created_at": "2026-09-28T13:25:28.000Z",
+        "display_text_range": [
+          0,
+          96
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-28T14:25:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2104563140193354086"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2097678869654548481",
+              "start": 3,
+              "username": "huangjiefurhm7"
+            },
+            {
+              "end": 41,
+              "id": "2009620713460887553",
+              "start": 27,
+              "username": "HujiaoFen_sad"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/g2WJoJ2mBG",
+              "end": 96,
+              "expanded_url": "https://x.com/huangjiefurhm7/status/2104562235968565630/photo/1",
+              "media_key": "3_2104562226392911872",
+              "start": 73,
+              "url": "https://t.co/g2WJoJ2mBG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104563140193354086",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2104562226392911872"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104562235968565630",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @huangjiefurhm7: 2.0了，前世@HujiaoFen_sad，求求泥们再fo回我吧喵૮ o̴̶̷᷄ ·̫ o̴̶̷̥᷅ ა https://t.co/g2WJoJ2mBG"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2104562226392911872"
+          ]
+        },
+        "author_id": "2097678869654548481",
+        "conversation_id": "2104562235968565630",
+        "created_at": "2026-09-28T13:21:52.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-28T14:21:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2104562235968565630"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 21,
+              "id": "2009620713460887553",
+              "start": 7,
+              "username": "HujiaoFen_sad"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/g2WJoJ2mBG",
+              "end": 76,
+              "expanded_url": "https://x.com/huangjiefurhm7/status/2104562235968565630/photo/1",
+              "media_key": "3_2104562226392911872",
+              "start": 53,
+              "url": "https://t.co/g2WJoJ2mBG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104562235968565630",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2104562226392911872"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "2.0了，前世@HujiaoFen_sad，求求泥们再fo回我吧喵૮ o̴̶̷᷄ ·̫ o̴̶̷̥᷅ ა https://t.co/g2WJoJ2mBG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-31T14:01:42.000Z",
+        "description": "最低🚪88 私信只回zfb口令\n双相1型 asd 焦虑障碍 cptsd/intj💜/血腥黄色猎奇键政避雷/#drugtwt/互fo互转欢迎/LGBTQ友好🏳️‍⚧️友好/真心话碎碎念/电波系女子/讨厌我或者喜欢我就给我打钱吧",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 61,
+                "start": 53,
+                "tag": "drugtwt"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Arashi0224",
+                "end": 23,
+                "expanded_url": "http://t.me/Arashi0224",
+                "start": 0,
+                "url": "https://t.co/dxbSmc3fRg"
+              }
+            ]
+          }
+        },
+        "id": "2061085349976432640",
+        "is_identity_verified": false,
+        "location": "未來電波基地",
+        "most_recent_tweet_id": "2104563140193354086",
+        "name": "Arashi",
+        "pinned_tweet_id": "2062420765241471117",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2061085349976432640/1788821807",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061085919617363968/PrIUHU4t_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 404,
+          "following_count": 215,
+          "like_count": 483,
+          "listed_count": 2,
+          "media_count": 35,
+          "tweet_count": 221
+        },
+        "url": "https://t.co/dxbSmc3fRg",
+        "username": "Arashiaka0224",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-09T13:31:13.000Z",
+        "description": "2007/infj/双相/希望我们能友好相处/前世@HujiaoFen_sad",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 39,
+                "start": 25,
+                "username": "HujiaoFen_sad"
+              }
+            ]
+          }
+        },
+        "id": "2097678869654548481",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2104562235968565630",
+        "name": "死んだ僕の彼女",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2097678869654548481/1790601746",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104559346755727360/3q1YkMKw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 1,
+          "like_count": 0,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 1
+        },
+        "url": "",
+        "username": "huangjiefurhm7",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
